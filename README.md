@@ -2,7 +2,7 @@
 
 *By u/CoffeeMilkyGalaxy on Reddit ([Milky-way-Galaxy](https://github.com/Milky-way-Galaxy) on GitHub), December 2026. If you repost or adapt this guide, please keep the credit.*
 
-Working, verified procedure for the **Vivo V20 SE (V2022, model 2023TN, global, Android 12 / Funtouch OS 12, build `PD2038CF_EX_A_8.9.50`, Qualcomm Snapdragon 665 / `trinket`)**.
+Working, verified **EDL 9008** procedure for the **Vivo V20 SE (V2022, model 2023TN, global, Android 12 / Funtouch OS 12, build `PD2038CF_EX_A_8.9.50`, Qualcomm Snapdragon 665 / `SM6125` / `trinket`)**.
 
 Verified on real hardware on 2026-12-24:
 
